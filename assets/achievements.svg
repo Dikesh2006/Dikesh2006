@@ -1,0 +1,44 @@
+<svg width="900" height="128" viewBox="0 0 900 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Achievements and Engineering Milestones">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Pull Shark -->
+  <rect x="4" y="6" width="212" height="116" rx="12" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="32" cy="34" r="14" fill="#22c55e" fill-opacity="0.14" stroke="#4ade80" stroke-width="1.2" />
+  <text x="32" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#4ade80">PR</text>
+  <text x="56" y="34" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Pull Shark</text>
+  <text x="56" y="50" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#4ade80">GITHUB ACHIEVEMENT</text>
+  <text x="20" y="78" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Merged pull requests across</text>
+  <text x="20" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">collaborative repositories.</text>
+
+  <!-- Card 2: YOLO -->
+  <rect x="230" y="6" width="212" height="116" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="258" cy="34" r="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="258" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">&gt;&gt;</text>
+  <text x="282" y="34" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">YOLO</text>
+  <text x="282" y="50" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#38bdf8">GITHUB ACHIEVEMENT</text>
+  <text x="246" y="78" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Shipped direct pull requests</text>
+  <text x="246" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">rapidly into main branches.</text>
+
+  <!-- Card 3: 16 Public Repos -->
+  <rect x="456" y="6" width="212" height="116" rx="12" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="484" cy="34" r="14" fill="#22c55e" fill-opacity="0.14" stroke="#4ade80" stroke-width="1.2" />
+  <text x="484" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#4ade80">16</text>
+  <text x="508" y="34" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Public Repos</text>
+  <text x="508" y="50" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#4ade80">OPEN SOURCE PORTFOLIO</text>
+  <text x="472" y="78" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Consistent builds spanning</text>
+  <text x="472" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">MERN, Next.js, Java &amp; Python.</text>
+
+  <!-- Card 4: Full-Stack Shipped -->
+  <rect x="682" y="6" width="214" height="116" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="710" cy="34" r="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="710" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">{ }</text>
+  <text x="734" y="34" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">MERN &amp; Next.js</text>
+  <text x="734" y="50" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#38bdf8">FULL STACK MILESTONE</text>
+  <text x="698" y="78" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">End-to-end apps with auth,</text>
+  <text x="698" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#94a3b8">payments, maps &amp; test suites.</text>
+</svg>
